@@ -1,0 +1,24 @@
+.DS_Store
+.build/
+.swiftpm/
+DerivedData/
+*.xcuserstate
+xcuserdata/
+
+# Local recordings, transcriptions, signing material, and build/test output
+*.wav
+*.aif
+*.aiff
+*.caf
+*.mp3
+*.m4a
+*.aac
+*.flac
+*.mid
+*.midi
+*.xcresult/
+*.xcarchive/
+*.p12
+*.mobileprovision
+.env
+.env.*
